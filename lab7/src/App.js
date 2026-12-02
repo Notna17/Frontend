@@ -9,6 +9,6 @@ export default function App() {
   if (page === '#task1') return <Task1 />;
 
   // Якщо відкрили просто localhost:3000 — відправляємо на головну сторінку
-  window.location.replace('/lab7.html');
+  window.location.replace('lab7.html');
   return null;
 }
