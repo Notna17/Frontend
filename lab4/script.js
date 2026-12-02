@@ -6,20 +6,21 @@ document.addEventListener('DOMContentLoaded', () => {
     const firstTarget = document.getElementById(`item-${firstTargetNumber}`);
     const secondTarget = document.querySelector(`#item-${secondTargetNumber}`);
 
-    const toggleColors = (element) => {
-        if (!element) {
-            return;
-        }
+    let firstClicked = false;
+    let secondClicked = false;
 
-        element.classList.toggle('active');
-    };
+    function changeFirstColor() {
+        firstClicked = !firstClicked;
 
-    if (firstTarget) {
-        firstTarget.addEventListener('click', () => toggleColors(firstTarget));
+        firstTarget.style.backgroundColor = firstClicked ? "brown" : "lime";
+        firstTarget.style.color = firstClicked ? "lime" : "brown";
     }
 
-    if (secondTarget) {
-        secondTarget.addEventListener('click', () => toggleColors(secondTarget));
+    function changeSecondColor() {
+        secondClicked = !secondClicked;
+
+        secondTarget.style.backgroundColor = secondClicked ? "navy" : "pink";
+        secondTarget.style.color = secondClicked ? "pink" : "navy";
     }
 
     const imageElement = document.getElementById('mainImage');
@@ -66,7 +67,8 @@ document.addEventListener('DOMContentLoaded', () => {
             img.remove();
         }
     };
-
+    firstTarget.addEventListener("click", changeFirstColor);
+    secondTarget.addEventListener("click", changeSecondColor);
     document.querySelector('[data-action="add"]').addEventListener('click', addImage);
     document.querySelector('[data-action="increase"]').addEventListener('click', increaseImage);
     document.querySelector('[data-action="decrease"]').addEventListener('click', decreaseImage);
