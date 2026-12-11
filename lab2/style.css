@@ -1,0 +1,56 @@
+.phone {
+    position: relative;
+    width: 90px;
+    height: 162px;
+    margin: 20px;
+    border: 1px solid #333;
+    border-radius: 20px;
+    background: #d8e6b9;
+    transform: scale(1.1);
+    transform-origin: top left;
+}
+
+.screen {
+    position: absolute;
+    width: 76px;
+    height: 82px;
+    border: 1px solid #222;
+    border-radius: 14px;
+    background: white;
+    transform: translate(6px, 6px);
+}
+
+.clock {
+    position: absolute;
+    font-size: 21px;
+    color: #222;
+    transform: translate(8px, 30px);
+}
+
+.buttons {
+    position: absolute;
+    width: 60px;
+    height: 54px;
+    transform: translate(14px, 98px);
+}
+
+.key {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border: 1px solid #222;
+    border-radius: 50%;
+    background: #493253;
+}
+
+.k1 { transform: translate(0px, 0px); }
+.k2 { transform: translate(23px, 0px); }
+.k3 { transform: translate(46px, 0px); }
+
+.k4 { transform: translate(0px, 19px); }
+.k5 { transform: translate(23px, 19px); }
+.k6 { transform: translate(46px, 19px); }
+
+.k7 { transform: translate(0px, 38px); }
+.k8 { transform: translate(23px, 38px); }
+.k9 { transform: translate(46px, 38px); }
