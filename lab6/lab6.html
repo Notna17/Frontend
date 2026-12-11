@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Добровольський Антон ІМ-41, варіант 26</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="container">
+        <section class="lab-block">
+            <h1>Лабораторна робота №6</h1>
+            <h2>API. Отримання даних з JSON</h2>
+            <p class="subtitle">Варіант: picture, name, city, country, postcode</p>
+
+            <div class="user-card">
+                <img id="userPhoto" src="" alt="Фото користувача" class="user-photo">
+
+                <div class="user-info">
+                    <div class="info-row">
+                        <span class="label">Ім'я:</span>
+                        <span id="userName" class="value">—</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Місто:</span>
+                        <span id="userCity" class="value">—</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Країна:</span>
+                        <span id="userCountry" class="value">—</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="label">Поштовий індекс:</span>
+                        <span id="userPostcode" class="value">—</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button id="loadUserBtn" type="button">Отримати дані</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
